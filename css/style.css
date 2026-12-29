@@ -220,3 +220,4 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);bo
 .ref{color:var(--gold);text-decoration:none;padding-left:2px}
 .prose .cite{font-size:.875rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
 .cite a{color:var(--gold)}
+.page-top .lead.stay{font-family:var(--display);font-weight:600;font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.2;color:var(--gold)}
