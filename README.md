@@ -4,7 +4,7 @@ Website for Golden Key Recovery LLC, Troy, Missouri. Plain HTML, CSS and JS, hos
 
 - `index.html`, `program.html`, `about.html`, `admissions.html` — the four pages
 - `css/style.css` — styles and brand colors
-- `js/main.js` — form check and background video loader
-- `assets/` — logo, fonts, photos, video
+- `js/main.js` — form check (the background video loader is unused; no video on the site)
+- `assets/` — logo, fonts, photos
 
 Preview build: the inquiry form does not send or store anything yet, and the page is hidden from search engines.
