@@ -66,7 +66,12 @@
     </ol>
 
     <div>
-    <form id="inquiry" class="form" novalidate>
+    <!-- data-endpoint: the Google Apps Script web app URL that saves requests to the Golden Key sheet. -->
+    <form id="inquiry" class="form" data-endpoint="" novalidate>
+      <div class="hp" aria-hidden="true">
+        <label for="f-website">Leave this field empty</label>
+        <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
       <div class="field">
         <label for="f-name">Your name</label>
         <input id="f-name" name="name" type="text" autocomplete="name" required>
@@ -139,6 +144,7 @@
         <span>I agree to receive text messages from Golden Key Recovery about my inquiry and scheduling. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not required to get help.</span>
       </label>
       <p class="form-error" id="form-error" role="alert" hidden>Please add your name, a phone number, who needs help, and drug of choice.</p>
+      <p class="form-error" id="send-error" role="alert" hidden>We could not send your request. Please try again, or call <a href="tel:+16365564673">(636) 556-HOPE (4673)</a>.</p>
       <button class="btn btn-gold btn-wide" type="submit">Request a call</button>
       <p class="fine">Your information is confidential. See our <a href="privacy.html">privacy policy</a>.</p>
     </form>
@@ -146,7 +152,7 @@
     <div class="done" id="done" role="status" tabindex="-1" hidden>
       <img src="assets/mark.png" alt="" width="72" height="72">
       <h3>Thank you<span id="done-name"></span>.</h3>
-      <p>This is a preview of the Golden Key Recovery site. Online requests are not being collected yet, so nothing you entered was sent or saved.</p>
+      <p>We got your request and will reach out to talk through next steps. If you need to talk sooner, call <a href="tel:+16365564673">(636) 556-HOPE (4673)</a>.</p>
     </div>
     </div>
   </div>

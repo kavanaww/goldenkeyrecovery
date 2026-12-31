@@ -101,6 +101,8 @@ select{appearance:none;-webkit-appearance:none;padding-right:40px;background-ima
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(232,200,103,.25)}
 .invalid{border-color:var(--error)}
 .form-error{color:var(--error);font-size:.9375rem}
+.form-error a{color:inherit;text-decoration:underline}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .fine{font-size:.875rem;color:var(--muted)}
 .form .fine{text-align:center}
 [hidden]{display:none !important}
